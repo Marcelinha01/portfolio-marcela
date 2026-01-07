@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marcela Carretti | Web & Automações Inteligentes</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="Favicon.png" type="image/png" sizes="32x32">
+    <link rel="shortcut icon" href="Favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="Favicon.png">
+</head>
+<body>
+
+    <!-- 3D Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="#" class="logo">Marcela Carretti</a>
+            <button id="theme-toggle" class="theme-toggle" onclick="toggleTheme()">
+                <span>🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-text-top">
+                <h1 class="gradient-text">Desenvolvimento Web &<br>Automações Inteligentes</h1>
+            </div>
+            
+            <div class="hero-image">
+                <!-- User photo -->
+                <img src="marcela.jpg" alt="Marcela Carretti">
+            </div>
+
+            <div class="hero-text-bottom">
+                <p>
+                    Transformo ideias em experiências digitais memoráveis e fluxos de trabalho automatizados com n8n. 
+                    Domínio técnico, visão estratégica e inovação para posicionar sua marca à frente do mercado.
+                </p>
+                <div style="margin-top: 30px;">
+                    <a href="https://wa.me/5511996374327" target="_blank" rel="noopener" class="btn">Contratar Agora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/5511996374327" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <img src="whatsapp.png" alt="WhatsApp">
+    </a>
+
+    <!-- Who I Am -->
+    <section id="sobre">
+        <div class="container">
+            <h2>Quem Sou</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p style="font-size: 1.2rem;">
+                    Profissional de Tecnologia da Informação, graduanda em <strong>Gestão de TI pela Universidade São Judas Tadeu</strong>. 
+                    Atuo como freelancer especialista em desenvolvimento web e automações.
+                </p>
+                <p>
+                    Possuo base sólida em programação, bancos de dados, redes e sistemas. 
+                    Meu foco é aliar conhecimento técnico robusto à criação de soluções modernas, eficientes e visualmente impactantes 
+                    que convertem visitantes em clientes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="tech">
+        <div class="container">
+            <h2>Stack Tecnológica</h2>
+            <div class="tech-grid">
+                <!-- Tech Items with 3D effect via CSS -->
+                <div class="tech-item">
+                    <div class="tech-icon" style="color: #f7df1e;"><i class="devicon-javascript-plain"></i></div>
+                    <span class="tech-name">JavaScript</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon" style="color: #339933;"><i class="devicon-nodejs-plain"></i></div>
+                    <span class="tech-name">Node.js</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon" style="color: #f89820;"><i class="devicon-java-plain"></i></div>
+                    <span class="tech-name">Java</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon" style="color: #336791;"><i class="devicon-postgresql-plain"></i></div>
+                    <span class="tech-name">SQL</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon" style="color: #e34f26;"><i class="devicon-html5-plain"></i></div>
+                    <span class="tech-name">HTML5</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon" style="color: #1572b6;"><i class="devicon-css3-plain"></i></div>
+                    <span class="tech-name">CSS3</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon" style="color: #ea4aaa;"><i class="fas fa-bolt"></i></div>
+                    <span class="tech-name">n8n</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon" style="color: var(--text);"><i class="devicon-github-original"></i></div>
+                    <span class="tech-name">GitHub</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="servicos">
+        <div class="container">
+            <h2>O Que Eu Entrego</h2>
+            <div class="grid-cards">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Sites profissionais, responsivos e de alta performance que garantem presença digital forte e autoridade.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-robot"></i></div>
+                    <h3>Automações n8n</h3>
+                    <p>Fluxos inteligentes para integrar sistemas, eliminar tarefas manuais e otimizar a produtividade do seu negócio.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Integração de Sistemas</h3>
+                    <p>Conexão entre diferentes ferramentas e APIs para criar um ecossistema digital fluido e eficiente.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Performance & UX</h3>
+                    <p>Foco total na experiência do usuário e velocidade de carregamento para maximizar conversões.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projetos">
+        <div class="container">
+            <h2>Projetos em Destaque</h2>
+            <div class="grid-cards">
+                <div class="card">
+                    <h3>Sistema de Cálculo Acadêmico</h3>
+                    <p>Aplicação desenvolvida em Java para cálculo e gestão de médias escolares, demonstrando lógica robusta e POO.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Java</span>
+                        <span class="project-tag">Lógica</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Infraestrutura de Rede</h3>
+                    <p>Projeto de configuração de rede local simulada no Packet Tracer, garantindo conectividade e segurança de dados.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Redes</span>
+                        <span class="project-tag">Cisco Packet Tracer</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Landing Page High-End</h3>
+                    <p>Página de alta conversão desenvolvida com HTML, CSS e JS moderno, focada em design responsivo e interatividade.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Frontend</span>
+                        <span class="project-tag">UX/UI</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Sistema de Varejo</h3>
+                    <p>Modelagem completa e implementação de banco de dados SQL para gestão de um mercado, focando em integridade de dados.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">SQL</span>
+                        <span class="project-tag">Database</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Languages -->
+    <section id="formacao">
+        <div class="container">
+            <h2>Formação & Idiomas</h2>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 50px; justify-content: center;">
+                
+                <!-- Timeline Education -->
+                <div style="flex: 1; min-width: 300px;">
+                    <h3 style="margin-bottom: 30px; text-align: center;">Jornada Acadêmica</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">Em andamento</span>
+                            <h4>Gestão da Tecnologia da Informação</h4>
+                            <p>Universidade São Judas Tadeu</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">Em andamento</span>
+                            <h4>Dev Club</h4>
+                            <p>Formação Fullstack</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">Concluído</span>
+                            <h4>Ensino Médio Completo</h4>
+                            <p>Base educacional sólida.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages & Skills -->
+                <div style="flex: 1; min-width: 300px;">
+                    <h3 style="margin-bottom: 30px; text-align: center;">Conhecimentos</h3>
+                    <div class="card" style="padding: 30px;">
+                        <h4 style="margin-bottom: 15px;"><i class="fas fa-globe"></i> Idiomas</h4>
+                        <ul style="list-style: none; margin-bottom: 20px;">
+                            <li style="margin-bottom: 10px; display: flex; justify-content: space-between;">
+                                <span>Português</span>
+                                <span style="color: var(--accent-primary); font-weight: 700;">Nativo</span>
+                            </li>
+                            <li style="display: flex; justify-content: space-between;">
+                                <span>Inglês</span>
+                                <span style="color: var(--accent-primary); font-weight: 700;">Intermediário</span>
+                            </li>
+                        </ul>
+
+                        <h4 style="margin-bottom: 15px;"><i class="fas fa-tools"></i> Ferramentas</h4>
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <span class="project-tag">Windows</span>
+                            <span class="project-tag">Linux</span>
+                            <span class="project-tag">Office 365</span>
+                            <span class="project-tag">VS Code</span>
+                            <span class="project-tag">Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section id="contato" style="text-align: center;">
+        <div class="container">
+            <h2 class="gradient-text">Pronto para elevar seu projeto?</h2>
+            <p style="max-width: 600px; margin: 0 auto 40px;">
+                Não deixe para depois. Vamos criar juntos uma solução tecnológica que destaca sua marca e automatiza seus resultados.
+            </p>
+            <a href="mailto:marcelacarretti8@gmail.com" class="btn" style="font-size: 1.2rem; padding: 20px 50px;">
+                QUERO CONTRATAR AGORA
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Marcela Carretti. Todos os direitos reservados.</p>
+            <p style="font-size: 0.9rem; margin-top: 10px;">Desenvolvimento Web • Automações • Tecnologia</p>
+            <div style="margin-top: 20px; font-size: 1.5rem;">
+                <a href="#" style="color: var(--text); margin: 0 10px;"><i class="fab fa-linkedin"></i></a>
+                <a href="#" style="color: var(--text); margin: 0 10px;"><i class="fab fa-github"></i></a>
+                <a href="#" style="color: var(--text); margin: 0 10px;"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
